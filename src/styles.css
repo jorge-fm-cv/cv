@@ -132,24 +132,15 @@ h1, h2, h3, p, ul { margin: 0; }
   text-align: left;
 }
 
-.intro h1 span {
-  display: block;
-  margin-top: 14px;
-  color: var(--muted);
-  font-size: 12px;
-  font-weight: 600;
-  letter-spacing: 0.18em;
-  line-height: 1.4;
-  text-transform: uppercase;
-}
+
 
 .intro p {
-  max-width: 62ch;
+  
   margin: 0;
   color: var(--muted);
   font-size: 14.5px;
   line-height: 1.7;
-  text-align: left;
+  text-align: justify;
 }
 
 /* ---------- Rejilla: experiencia izquierda, sidebar derecha ---------- */
@@ -329,7 +320,10 @@ h2 {
   }
 
   .intro h1 { font-size: clamp(34px, 11vw, 46px); }
-  .intro p { font-size: 14px; }
+  .intro p { 
+     font-size: 15.5px;
+    line-height: 1.6;
+  }
 
   .content-grid {
     grid-template-columns: 1fr;
