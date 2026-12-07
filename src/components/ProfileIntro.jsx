@@ -1,4 +1,4 @@
-import profileImg from '../assets/profile.png'
+import profileImg from '../assets/profile.jpeg'
 import { intro } from '../data/cv.js'
 
 export default function ProfileIntro() {
