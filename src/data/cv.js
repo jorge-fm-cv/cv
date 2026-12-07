@@ -1,7 +1,7 @@
 export const contact = {
   email: 'franciscomigueljorge@gmail.com',
-  phone: '(983) 132 9634',
-  phoneHref: '+529831329634',
+  phone: '(983) 983 158 2516',
+  phoneHref: '+529831582516',
   location: 'Bacalar, QR',
 }
 
@@ -31,7 +31,7 @@ export const skills = [
   'Laravel',
   'CodeIgniter',
   'Redux',
-  'Scraping',
+  'Web Scraping',
   'Google Forms',
   'CSS',
   'Tailwind',

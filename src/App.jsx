@@ -3,6 +3,7 @@ import Topbar from './components/Topbar.jsx'
 import ProfileIntro from './components/ProfileIntro.jsx'
 import Sidebar from './components/Sidebar.jsx'
 import Experience from './components/Experience.jsx'
+import Courses from './components/Courses.jsx'
 
 export default function App(){
 
@@ -19,6 +20,7 @@ export default function App(){
                     <Sidebar />
                     <Experience />
                 </div>
+                <Courses />
                 </section>
             </main>
         </>
