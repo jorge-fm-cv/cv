@@ -1,0 +1,17 @@
+# Dependencias
+node_modules
+
+# Build de producción
+dist
+
+# Sistema operativo / editor
+.DS_Store
+.vscode/*
+!.vscode/extensions.json
+.idea
+
+# Variables de entorno y logs
+.env
+.env.*
+!.env.example
+*.log
